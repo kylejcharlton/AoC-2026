@@ -17,7 +17,7 @@ Map<int, int> calculateCounts(List<String> lines) {
 
 int _day01_1(List<String> lines) {
   var counts = calculateCounts(lines);
-  
+
   var top3 = [];
   for (var i = 0; i < 3; i++) {
     for (var e in counts.entries) {

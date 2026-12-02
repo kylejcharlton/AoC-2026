@@ -16,6 +16,8 @@ void main(List<String> arguments) {
     switch (int.tryParse(arguments.first)) {
       case 1:
         day01(readLines("input/day01.txt"));
+      case 2:
+        day02(readLines("input/day02.txt"));
       default:
         print("Unknown argument.");
     }
