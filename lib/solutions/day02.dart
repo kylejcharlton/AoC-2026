@@ -52,7 +52,7 @@ int _day02_2(String line) {
 }
 
 void day02(List<String> lines) {
-  print("Day 01:");
+  print("Day 02:");
   print("  Part 1: ${_day02_1(lines[0])}");
   print("  Part 2: ${_day02_2(lines[0])}");
 }
