@@ -1,5 +1,3 @@
-import 'dart:math';
-
 int _countSquares(List<List<String>> map, int i, int j) {
   if (map[i][j] != "#") return 0;
 
