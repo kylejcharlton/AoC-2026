@@ -20,6 +20,8 @@ void main(List<String> arguments) {
         day02(readLines("input/day02.txt"));
       case 3:
         day03(readLines("input/day03.txt"));
+        case 4:
+        day04(readLines("input/day04.txt"));
       default:
         print("Unknown argument.");
     }
