@@ -49,28 +49,10 @@ void _go2(int num, List<String> buttons) {
       _go2(result, buttons);
     }
   }
-
 }
 
 int _solve2(int num, String button) {
-  int result;
-  if (button == "bksp") {                       // [bksp]
-    result = num >= 10 ? int.parse("$num".substring(0, "$num".length - 1)) : 0;
-  } else if (button == "oct") {                 // [oct]
-    result = int.parse(num.toRadixString(8));
-  } else if (int.tryParse(button) != null) {    // [N]
-    result = int.parse("$num$button");
-  } else if (button.startsWith("*")) {          // [*N]
-    result = num * int.parse(button.split("*")[1]);
-  } else if (button.startsWith("/")) {          // [/N]
-    result = num ~/ int.parse(button.split("/")[1]);
-  } else if (button.split("->").length == 2) {  // [A->B]
-    var toReplace = button.split("->");
-    result = int.parse("$num".replaceAll(toReplace[0], toReplace[1]));
-  } else {
-    throw FormatException("Unknown button: [$button]");
-  }
-
+  int result = _solve(num, button);
   return result > 9999 ? num : result;
 }
 
